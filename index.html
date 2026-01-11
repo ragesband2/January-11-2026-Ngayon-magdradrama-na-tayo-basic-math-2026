@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ngayon magdradrama na tayo basic math! 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .year {
+            font-size: 1.5rem;
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        
+        .card {
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+            display: flex;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+        
+        .card-image {
+            width: 200px;
+            height: 200px;
+            overflow: hidden;
+            position: relative;
+        }
+        
+        .card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: filter 2s ease, transform 2s ease;
+        }
+        
+        .card:hover .card-image img {
+            filter: hue-rotate(90deg) saturate(1.5);
+            transform: scale(1.05);
+        }
+        
+        .card-glow {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0) 70%);
+            opacity: 0;
+            transition: opacity 2s ease;
+        }
+        
+        .card:hover .card-glow {
+            opacity: 1;
+        }
+        
+        .card-content {
+            padding: 20px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        
+        .card-number {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #3498db;
+            margin-bottom: 10px;
+        }
+        
+        .card-text {
+            font-size: 1.1rem;
+            line-height: 1.5;
+            color: #34495e;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+        
+        .card-text:hover {
+            color: #e74c3c;
+        }
+        
+        .voice-controls {
+            margin-top: 10px;
+            display: flex;
+            gap: 10px;
+        }
+        
+        .voice-btn {
+            padding: 5px 10px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            background-color: #3498db;
+            color: white;
+            transition: background-color 0.3s ease;
+        }
+        
+        .voice-btn:hover {
+            background-color: #2980b9;
+        }
+        
+        .voice-btn.male {
+            background-color: #9b59b6;
+        }
+        
+        .voice-btn.male:hover {
+            background-color: #8e44ad;
+        }
+        
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ngayon magdradrama na tayo basic math!</h1>
+        <div class="year">2026</div>
+    </header>
+    
+    <main class="container">
+        <div class="card">
+            <div class="card-image">
+                <img src="https://picsum.photos/seed/nursery/200/200.jpg" alt="Nursery">
+                <div class="card-glow"></div>
+            </div>
+            <div class="card-content">
+                <div class="card-number">1 card</div>
+                <div class="card-text" data-text="mula nursery, kinder, prep hindi nila tayo mahal isa lang pwede.">mula nursery, kinder, prep hindi nila tayo mahal isa lang pwede.</div>
+                <div class="voice-controls">
+                    <button class="voice-btn female" data-voice="female">Babae Boses</button>
+                    <button class="voice-btn male" data-voice="male">Lalake Boses</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-image">
+                <img src="https://picsum.photos/seed/gradeschool/200/200.jpg" alt="Grade School">
+                <div class="card-glow"></div>
+            </div>
+            <div class="card-content">
+                <div class="card-number">2 cards</div>
+                <div class="card-text" data-text="naman grade school immature, selosa, may third party nayan isa lang daw.">naman grade school immature, selosa, may third party nayan isa lang daw.</div>
+                <div class="voice-controls">
+                    <button class="voice-btn female" data-voice="female">Babae Boses</button>
+                    <button class="voice-btn male" data-voice="male">Lalake Boses</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-image">
+                <img src="https://picsum.photos/seed/puppylove/200/200.jpg" alt="Puppy Love">
+                <div class="card-glow"></div>
+            </div>
+            <div class="card-content">
+                <div class="card-number">3 cards</div>
+                <div class="card-text" data-text="puppy love casual lang infatuation edi I hate the one. Kasi high school feels.">puppy love casual lang infatuation edi I hate the one. Kasi high school feels.</div>
+                <div class="voice-controls">
+                    <button class="voice-btn female" data-voice="female">Babae Boses</button>
+                    <button class="voice-btn male" data-voice="male">Lalake Boses</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-image">
+                <img src="https://picsum.photos/seed/seniorhigh/200/200.jpg" alt="Senior High">
+                <div class="card-glow"></div>
+            </div>
+            <div class="card-content">
+                <div class="card-number">4 cards</div>
+                <div class="card-text" data-text="hirap ng move on sa senior high school ayoko maging rebound.">hirap ng move on sa senior high school ayoko maging rebound.</div>
+                <div class="voice-controls">
+                    <button class="voice-btn female" data-voice="female">Babae Boses</button>
+                    <button class="voice-btn male" data-voice="male">Lalake Boses</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-image">
+                <img src="https://picsum.photos/seed/college/200/200.jpg" alt="College">
+                <div class="card-glow"></div>
+            </div>
+            <div class="card-content">
+                <div class="card-number">5 cards</div>
+                <div class="card-text" data-text="ligawan nyo nako sa college. Ilang beses break. May iba nayan.">ligawan nyo nako sa college. Ilang beses break. May iba nayan.</div>
+                <div class="voice-controls">
+                    <button class="voice-btn female" data-voice="female">Babae Boses</button>
+                    <button class="voice-btn male" data-voice="male">Lalake Boses</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-image">
+                <img src="https://picsum.photos/seed/adult/200/200.jpg" alt="Adult">
+                <div class="card-glow"></div>
+            </div>
+            <div class="card-content">
+                <div class="card-number">6 cards</div>
+                <div class="card-text" data-text="wag bigay lahat sila maghabol kapag may harang F.O. na.">wag bigay lahat sila maghabol kapag may harang F.O. na.</div>
+                <div class="voice-controls">
+                    <button class="voice-btn female" data-voice="female">Babae Boses</button>
+                    <button class="voice-btn male" data-voice="male">Lalake Boses</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <div class="card-image">
+                <img src="https://picsum.photos/seed/trilyon/200/200.jpg" alt="Trilyon">
+                <div class="card-glow"></div>
+            </div>
+            <div class="card-content">
+                <div class="card-number">7 cards</div>
+                <div class="card-text" data-text="to trilyon bahala na kayo maraming asawa masaya kaya galit sina Santa Claus gusto nya marami kung isa lang lahat galit sila tanga. Damihin natin asawa natin ulit.">to trilyon bahala na kayo maraming asawa masaya kaya galit sina Santa Claus gusto nya marami kung isa lang lahat galit sila tanga. Damihin natin asawa natin ulit.</div>
+                <div class="voice-controls">
+                    <button class="voice-btn female" data-voice="female">Babae Boses</button>
+                    <button class="voice-btn male" data-voice="male">Lalake Boses</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <p>© 2026 Ngayon magdradrama na tayo basic math! All rights reserved.</p>
+    </footer>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Get all card text elements
+            const cardTexts = document.querySelectorAll('.card-text');
+            
+            // Add click event to card texts
+            cardTexts.forEach(text => {
+                text.addEventListener('click', function() {
+                    const textToSpeak = this.getAttribute('data-text');
+                    speakText(textToSpeak, 'female');
+                });
+            });
+            
+            // Get all voice buttons
+            const voiceButtons = document.querySelectorAll('.voice-btn');
+            
+            // Add click event to voice buttons
+            voiceButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    const cardText = this.closest('.card-content').querySelector('.card-text');
+                    const textToSpeak = cardText.getAttribute('data-text');
+                    const voiceType = this.getAttribute('data-voice');
+                    speakText(textToSpeak, voiceType);
+                });
+            });
+            
+            // Function to speak text
+            function speakText(text, voiceType) {
+                // Cancel any ongoing speech
+                window.speechSynthesis.cancel();
+                
+                // Create a new speech synthesis utterance
+                const utterance = new SpeechSynthesisUtterance(text);
+                
+                // Set language to Filipino (Tagalog)
+                utterance.lang = 'tl-PH';
+                
+                // Get available voices
+                const voices = window.speechSynthesis.getVoices();
+                
+                // Find a male or female voice based on the voiceType
+                let selectedVoice;
+                
+                if (voiceType === 'male') {
+                    // Try to find a male voice
+                    selectedVoice = voices.find(voice => 
+                        voice.name.includes('Male') || 
+                        voice.name.includes('male') || 
+                        voice.name.includes('David') ||
+                        voice.name.includes('Daniel')
+                    );
+                } else {
+                    // Try to find a female voice
+                    selectedVoice = voices.find(voice => 
+                        voice.name.includes('Female') || 
+                        voice.name.includes('female') || 
+                        voice.name.includes('Samantha') ||
+                        voice.name.includes('Karen')
+                    );
+                }
+                
+                // If we found a matching voice, use it
+                if (selectedVoice) {
+                    utterance.voice = selectedVoice;
+                }
+                
+                // Set other speech properties
+                utterance.rate = 0.9;
+                utterance.pitch = voiceType === 'male' ? 0.8 : 1.0;
+                utterance.volume = 1.0;
+                
+                // Speak the text
+                window.speechSynthesis.speak(utterance);
+            }
+            
+            // Load voices when they're ready
+            if (window.speechSynthesis.onvoiceschanged !== undefined) {
+                window.speechSynthesis.onvoiceschanged = function() {
+                    // Voices are loaded
+                };
+            }
+            
+            // Initial load of voices
+            window.speechSynthesis.getVoices();
+        });
+    </script>
+</body>
+</html>
